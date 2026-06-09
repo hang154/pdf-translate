@@ -1,0 +1,28 @@
+[project]
+name = "local-pdf-translator"
+version = "0.1.0"
+description = "Local vLLM-backed PDF translation and layout-preserving typesetting wrappers"
+requires-python = ">=3.11"
+dependencies = [
+    "openai>=1.0",
+    "pymupdf>=1.24",
+    "pydantic>=2",
+    "rich>=13",
+    "typer>=0.12",
+    "tqdm>=4",
+    "tenacity>=8",
+]
+
+[project.optional-dependencies]
+server = [
+    "vllm",
+    "transformers",
+    "accelerate",
+]
+test = [
+    "pytest>=8",
+]
+
+[tool.pytest.ini_options]
+pythonpath = ["src", "."]
+testpaths = ["tests"]

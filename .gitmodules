@@ -1,0 +1,3 @@
+[submodule "vendor/DocMTAgent"]
+	path = vendor/DocMTAgent
+	url = https://github.com/YutongWang1216/DocMTAgent.git

@@ -1,0 +1,21 @@
+# Python caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Runtime outputs
+artifacts*/
+logs/
+work/
+
+# Local large/generated PDFs and images from runs
+*.no_watermark.*.pdf
+*.ko.mono.pdf
+*.ko.dual.pdf
+translated_*.pdf
+rendered/
+
+# Local environment
+.env
+.venv/
+venv/
